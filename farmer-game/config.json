@@ -1,0 +1,8 @@
+{
+    "levels": [
+      { "time": 60, "goal": 15, "spawn": 0.8 },
+      { "time": 50, "goal": 25, "spawn": 0.6 },
+      { "time": 40, "goal": 35, "spawn": 0.4 }
+    ]
+  }
+  
